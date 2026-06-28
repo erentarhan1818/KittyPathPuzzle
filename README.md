@@ -29,3 +29,4 @@ MVP, Expo Go içinde reklam SDK’sını yüklemeden çalışır. Reklam yerleş
 - `src/screens/`: ekranlar
 - `src/storage/`: yerel oyun durumu
 - `src/i18n/`, `src/theme/`, `src/config/`: dil, tasarım ve yapılandırma
+# KittyPathPuzzle
