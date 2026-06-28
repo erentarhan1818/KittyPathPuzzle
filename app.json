@@ -9,7 +9,11 @@
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.kitty-path-puzzle",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Kedi Yolunu Bul, geliştirme sırasında bu cihazdaki Expo Metro sunucusuna bağlanmak için yerel ağ erişimini kullanır."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -39,7 +43,14 @@
           }
         }
       ],
-      "expo-localization"
+      "expo-localization",
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-3940256099942544~3347511713",
+          "iosAppId": "ca-app-pub-3940256099942544~1458002511"
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,
