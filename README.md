@@ -1,50 +1,31 @@
-# Welcome to your Expo app 👋
+# Kedi Yolunu Bul / Kitty Path Puzzle
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Expo SDK 54, React Native ve TypeScript ile hazırlanmış çevrimdışı mobil yol bulmaca oyunu.
 
-## Get started
-
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Çalıştırma
 
 ```bash
-npm run reset-project
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+MVP, Expo Go içinde reklam SDK’sını yüklemeden çalışır. Reklam yerleşimleri arayüzde görünür; native Google Mobile Ads entegrasyonu `src/config/ads.ts` içinden sonraki yayın adımında etkinleştirilir.
 
-## Learn more
+## Özellikler
 
-To learn more about developing your project with Expo, look at the following resources:
+- Deterministic generator ile 240 oynanabilir bölüm
+- Kolay, Normal, Zor ve Uzman zorlukları
+- Doğru yol animasyonu, yanlış hamle ve kalp sistemi
+- İpucu, ekstra can, yeniden başlatma ve bölüm tamamlama akışları
+- Türkçe/İngilizce dil desteği
+- AsyncStorage ile cihazda ilerleme, coin ve ayar kaydı
+- Tamamen çevrimdışı oyun; hesap, backend ve veritabanı yok
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Yapı
 
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- `app/`: Expo Router rota dosyaları
+- `src/components/`: ortak UI ve oyun bileşenleri
+- `src/game/`: level generator ve oyun tipleri
+- `src/screens/`: ekranlar
+- `src/storage/`: yerel oyun durumu
+- `src/i18n/`, `src/theme/`, `src/config/`: dil, tasarım ve yapılandırma
